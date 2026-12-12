@@ -1,0 +1,4 @@
+interface:
+  display_name: Trip Planner
+  short_description: Plan trips together in shared documents, files or chat
+  default_prompt: Use $trip-planner to maintain my itinerary in a shared document, file or chat. Preserve bookings and other travelers' edits, and rank up to three options per decision.

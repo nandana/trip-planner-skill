@@ -1,0 +1,41 @@
+# Example prompts
+
+Use these after providing the [Trip Planner instructions](../SKILL.md). Replace the example dates and preferences with your own.
+
+## Start a car-free weekend
+
+> Plan a weekend for two in Lisbon, May 14–16, 2027. Our train arrives at Santa Apolónia at 10 am Friday and leaves from the same station at 5 pm Sunday. We have €650 total excluding train tickets. Prioritize local food, tiled architecture, and viewpoints. Prefer transit and short walks with few steep hills. Find three clean, quiet hotel options under €150 per night with private bathrooms. Show the full two-night cost. Leave Saturday evening free.
+
+## Improve an existing plan
+
+> Read every tab of my workbook. Keep my notes and confirmed bookings. Suggest up to three options for Saturday afternoon near the last morning stop. Include a rainy-day choice. Show costs for both travelers, door-to-door times, and the latest time to leave for our dinner reservation.
+
+## Add a confirmation
+
+> Add the attached redacted tour confirmation. Keep pickup and departure times separate. Check the operator’s published stops, mark the return time as estimated if necessary, and flag any missing meeting point. Record the deposit only once. Show what remains due and when.
+
+## Try the sample
+
+> In a copy of the fictional Port Lumen workbook, replace the pier walk with Quay Gallery. Update the schedule and budget together. Keep the booked class and the tram. Check that both daily and trip totals agree. Use only the sample data.
+
+## Create a map
+
+> For my real trip, export the selected stops as a Google My Maps CSV grouped by day. Verify coordinates, remove duplicates, omit private details and list unresolved locations separately. Include import instructions.
+
+## Start in chat and move to a shared page later
+
+> Keep a temporary itinerary in this conversation. Label each revision and show the updated days, budget, and decisions after each change. We have no spreadsheet. Start with a two-night, car-free weekend in Porto for two in June. Ask us for the essential missing details.
+
+> We now have a shared page. Read it first, then merge our latest chat plan with the notes already there. Avoid duplicate bookings. Keep unresolved decisions open. Once you verify the update, use that page as our main plan.
+
+## Divide work between two agents
+
+Give both agents authorized access to the same document. Try these requests with the [fictional shared plan](shared-plan.md).
+
+> Agent A, add the two lunch suggestions below Saturday’s class. Preserve the transport notes and leave the meal undecided.
+
+> Agent B, check the tram timing against the studio arrival deadline. Add the departure time under Saturday travel. Preserve any new lunch suggestions and flag conflicts.
+
+## Resolve a disagreement
+
+> Read the latest shared plan. Two travelers have proposed different lunches. Show both choices, walking times, dietary fit, and price differences. Keep the current budget unchanged until we choose. If you cannot edit the plan, give us the exact text to insert.
