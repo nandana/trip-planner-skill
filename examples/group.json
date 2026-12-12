@@ -1,0 +1,15 @@
+{
+  "trip_id": "fictional-weekend", "title": "Studio Saturday · Fictional example", "revision": 3,
+  "travelers": ["A","B","C"],
+  "activities": [
+    {"id":"walk","title":"Harbor walk","place":"Sample promenade","lat":38.706,"lon":-9.136,"status":"selected","people":["A","B"],"start":"2027-05-15T08:30:00+01:00","end":"2027-05-15T09:15:00+01:00"},
+    {"id":"coffee","title":"Café and sketching","place":"Sample café","lat":38.707,"lon":-9.137,"status":"selected","people":["C"],"start":"2027-05-15T08:30:00+01:00","end":"2027-05-15T09:15:00+01:00"},
+    {"id":"art","title":"Printmaking workshop","place":"Sample studio","lat":38.708,"lon":-9.138,"status":"booked","people":["A","B","C"],"start":"2027-05-15T10:00:00+01:00","end":"2027-05-15T12:00:00+01:00"},
+    {"id":"backup","title":"Indoor backup","place":"Sample gallery","status":"proposed","people":["A","B"],"start":"2027-05-15T08:30:00+01:00","end":"2027-05-15T09:15:00+01:00"}
+  ],
+  "expenses": [
+    {"id":"class","payer":"A","currency":"EUR","amount":9000,"shares":{"A":3000,"B":3000,"C":3000}},
+    {"id":"meal","payer":"B","currency":"EUR","amount":3000,"shares":{"A":1000,"B":1000,"C":1000}}
+  ],
+  "transfers": [{"id":"repaid","currency":"EUR","sender":"C","recipient":"A","amount":1000}]
+}

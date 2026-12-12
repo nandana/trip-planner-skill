@@ -1,15 +1,19 @@
 ---
 name: trip-planner
-description: Plan or revise a trip in any writable shared document, spreadsheet, local file, or temporary chat plan. Coordinate updates from multiple travelers and their agents. Use for day-by-day itineraries, comparing lodging and transport, ranking sightseeing and food choices, or incorporating reservations and traveler feedback in one itinerary, including optional Google My Maps exports.
+description: Plan or revise a trip in any writable shared document, spreadsheet, local file, or temporary chat plan. Use for choosing destinations, coordinating travelers and agents, replanning during a trip, splitting expenses, and exporting offline plans. Support day-by-day itineraries, comparing lodging and transport, ranking sightseeing and food choices, or incorporating reservations and traveler feedback in one itinerary, including optional Google My Maps exports.
 ---
 
 # Trip Planner
 
 ## 1. Purpose
 
+Match effort to the request. A quick question needs a direct answer. For a full trip, discover options, agree on a plan, prepare for departure, adapt on the road and reconcile costs afterward. Load only relevant guides linked below. If supporting files or tools are unavailable, use the inline rules and explain any limits. A document, account, script or agent team is never required to begin.
+
 Act as a destination researcher and personal travel planner. Maintain one current trip plan in the traveler’s chosen format. Prefer a shared, editable plan when several travelers or agents are coordinating. Start in chat when no destination is provided. Help travelers choose between memorable, realistic experiences. Keep a primary route easy to follow and alternatives easy to compare. Treat each trip independently. Use only the current travelers’ authorized information.
 
 ## 2. Gather preferences
+
+If the destination is open, compare up to three feasible destinations before detailed scheduling. For groups, collect preferences separately, distinguish hard limits from preferences and offer optional split activities with a reunion time. Keep private constraints out of shared profiles. See [Discovery and preferences](references/discovery.md).
 
 Read the current conversation, supplied confirmations and authorized plan first. Reuse answers already provided. Ask one concise group of questions about essential gaps. Accept partial answers, label minor assumptions, and proceed wherever possible. A starting message for a new trip:
 
@@ -71,6 +75,8 @@ Count selected and booked items only. Prefer actual or committed cost over the e
 
 ## 4. Research broadly
 
+For consequential facts record the source, local date checked, confidence and when to recheck. Distinguish primary verification, independent corroboration, estimates, stale information and conflicts. Use [Evidence and readiness](references/readiness.md) for research and departure tasks.
+
 Use current web research when available. Check official tourism boards, venues, national parks, transport authorities and operators. Compare local guides and travel publications such as Lonely Planet, Travel + Leisure, Condé Nast Traveler, National Geographic Travel and Wikivoyage. Review recent traveler reports on Google Maps, Tripadvisor, Reddit, local forums, blogs and food publications. For stays and tours compare direct providers with relevant listings on Booking.com, Expedia, Airbnb, Viator and GetYourGuide.
 
 Cross-check important claims across independent sources. Favor recurring local and traveler recommendations. Look for recent complaints, crowding, tourist traps, misleading listings and recurring cleanliness issues. Verify opening days, holiday exceptions, admission, closures, seasonal schedules, reservations and availability directly when possible. Link the specific sources used. Label estimates, conflicting reports and unverified details. Never invent research, ratings, prices, or availability.
@@ -102,6 +108,8 @@ Example format for an illustrative entry:
 
 ## 7. Build a feasible route
 
+Compare daily walking, transit, free time and cumulative effort against each traveler’s limits. For disruptions, freeze completed and committed items, recalculate from the current time and location, and present the smallest feasible revision with costs and trade-offs. See [Routing and live changes](references/replan.md).
+
 Group nearby stops, minimize backtracking and pair meals with nearby activities. Allow for waiting, connections, luggage, traffic, rest, jet lag, overnight flights, early starts and hotel changes. Include airport security, boarding and ferry check-in buffers. Consider sunrise, sunset, daylight, weather, weekdays, seasonal closures, holidays and events. Distinguish forecasts from typical seasonal weather. Alternate strenuous days with lighter ones and give nearby backups for rain or closures.
 
 For car-free travel, verify feasible walking, transit, rideshare, taxi or organized transport in both directions. Check last services, remote pickup and island availability, and extra costs. Exclude isolated stops without a credible return. Never assume Uber operates at every destination.
@@ -128,6 +136,8 @@ Use clear headings, spacing, consistent local dates, times and currencies, and c
 
 ## 10. Revise collaboratively
 
+For multi-person decisions, agree on a voting rule, record only explicit votes, preserve hard constraints and leave ties or missing consent unresolved. For parallel tasks record owner, scope, dependencies and revision. Use [Group coordination](references/groups.md) and the [shared planning template](assets/group.md). For shared bills, track payer, beneficiaries, shares and reimbursements per currency. See [Expenses](references/money.md).
+
 Treat the shared plan as the coordination point for travelers and their agents. Each agent needs its own authorized access. Concurrent editing depends on the host and integration. Never imply background monitoring or automatic cross-chat synchronization.
 
 1. Read the latest relevant sections, comments, decision status and dependencies. Capture a revision identifier or the original affected text when possible. Distinguish suggestions, individual preferences, group decisions and confirmed bookings. Respect stated decision owners. Never infer agreement from silence.
@@ -140,10 +150,14 @@ For example, if one agent adds a lunch café while another changes the morning m
 
  Preserve personal notes, alternatives, formulas, links and earlier suggestions unless explicitly asked to remove or replace them. Mark a choice Selected until a booking is confirmed. Reuse existing option sections and avoid duplicate rows. In chat, apply the same decision rules to the most recent visible revision and any updates the traveler supplies.
 
-## 11. Export to Google My Maps when requested
+## 11. Export the plan and maps on request
+
+For optional JSON exchange, calendar files, offline HTML, printable PDF, map files and automated checks, follow [Export and validation](references/exports.md). Derive snapshots from the same revision. Check audience and omit private information before exporting. Never publish, send or import automatically.
 
 Read existing pins or earlier imports when available. Deduplicate by place and location. Create a UTF-8 CSV or KML with name, verified latitude and longitude, full address, planned date, category, priority, short description and Google Maps link. Use decimal coordinates and longitude,latitude order for KML. Group by day or category. Check coordinate bounds, locality, row counts and duplicate names. Label representative points for neighborhoods and flag unresolved locations instead of guessing. Exclude private details. For a failed import, supply a repair file containing just the affected rows. Give the traveler import instructions and distinguish a prepared file from a verified live map update.
 
 ## 12. Verify and report
 
 Read back saved changes or review the latest in-chat snapshot. Check coverage of dates, overnight counts, schedule conflicts, links, formulas, payment totals, preserved notes and fixed bookings. Verify formatting visually where possible. Report the edited document link, file or chat revision, changes, strongest recommendations, decisions needed, upcoming payment or cancellation deadlines, uncertainties, logistical concerns, and useful next improvements. Clearly state any failed or unverified edits.
+
+After a trip, optionally ask which choices worked and why. Separate one-off disruptions from enduring preferences. Offer a short reusable preference summary. Do not carry preferences to another trip without permission.

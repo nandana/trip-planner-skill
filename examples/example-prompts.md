@@ -39,3 +39,19 @@ Give both agents authorized access to the same document. Try these requests with
 ## Resolve a disagreement
 
 > Read the latest shared plan. Two travelers have proposed different lunches. Show both choices, walking times, dietary fit, and price differences. Keep the current budget unchanged until we choose. If you cannot edit the plan, give us the exact text to insert.
+
+## Compare destinations
+
+> Suggest three places for five days in April from Boston. We have $2,000 total for two including flights, prefer coastal walks, and cannot drive. Compare realistic time on the ground and show which prices need checking.
+
+## Handle a vote
+
+> Three eligible travelers agreed on a majority. A prefers the gallery, B prefers the gardens and C has not voted. Record the result, leave the decision open and show when we need to decide. Do not guess C’s preference.
+
+## Recover from a delay
+
+> It is 4:40 pm and dinner check-in is at 6 pm. Allow 25 minutes for the ride, 15 minutes of waiting and a 10-minute buffer. Can we still take a 45-minute guided walk? Suggest the smallest change and update the group reunion time.
+
+## Settle costs
+
+> Use the group JSON example. Calculate what each person still owes after the reimbursement. Export only C’s scheduled events. Keep financial details out of the exported calendar.
