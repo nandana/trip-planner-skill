@@ -2,6 +2,12 @@
 
 Use these after providing the [Trip Planner instructions](../SKILL.md). Replace the example dates and preferences with your own.
 
+## Start a new trip
+
+> I want to plan a trip using Trip Planner.
+
+The first reply should ask for essential trip details and offer a shared Google Sheet, a shared Google Doc, or this chat as the working location. If the request already names a working location, use that choice.
+
 ## Start a car-free weekend
 
 > Plan a weekend for two in Lisbon, May 14–16, 2027. Our train arrives at Santa Apolónia at 10 am Friday and leaves from the same station at 5 pm Sunday. We have €650 total excluding train tickets. Prioritize local food, tiled architecture, and viewpoints. Prefer transit and short walks with few steep hills. Find three clean, quiet hotel options under €150 per night with private bathrooms. Show the full two-night cost. Leave Saturday evening free.

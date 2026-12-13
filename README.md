@@ -4,7 +4,33 @@ Turn travel dates, preferences, and reservations into a day-by-day plan in a sha
 
 [Platform setup](#install-or-use-trip-planner) · [Read the full instructions](SKILL.md) · [Try an example prompt](examples/example-prompts.md) · [See a shared plan](examples/shared-plan.md) · [Download the sample workbook](examples/sample-itinerary.xlsx)
 
-![Three days in fictional Port Lumen with hotel nights, a booked class, tram rides, rainy-day alternatives and daily costs](screenshots/itinerary-preview.png)
+[![Download skill ZIP](https://img.shields.io/badge/Download_skill_ZIP-334155?style=for-the-badge)](downloads/trip-planner.zip?raw=true)
+[![Add to ChatGPT](https://img.shields.io/badge/Add_to_ChatGPT-147D64?style=for-the-badge)](https://chatgpt.com/skills)
+[![Add to Claude](https://img.shields.io/badge/Add_to_Claude-A34823?style=for-the-badge)](https://claude.ai/plugins)
+[![Create in Gemini](https://img.shields.io/badge/Create_in_Gemini-405AC7?style=for-the-badge)](https://gemini.google.com/gems/create)
+
+For ChatGPT or Claude, download the skill ZIP and select your platform. For Gemini, [download the text guide](trip-planner.txt?raw=true) and add it to a new Gem. See [setup steps](#install-or-use-trip-planner).
+
+## How to use the skill
+
+![A traveler enters a Trip Planner example prompt in ChatGPT, asking for a New York City trip with four friends in the last week of July and providing a shared Google Sheet.](screenshots/how-to-use-trip-planner.png)
+
+<details>
+<summary>Copy the example prompt</summary>
+
+> Use the trip-planner skill to plan a trip to New York City with four friends during the last week of July. Use this Google Sheet [Google Sheet link] to coordinate. Ask about our budget, interests, and pace before drafting an itinerary.
+
+</details>
+
+## How group planning works
+
+Travelers share their destination, dates, and preferences. Each traveler can use `trip-planner-skill` with ChatGPT, Claude, or Gemini to compare flights and stays, find activities and restaurants, work out local transport, and summarize reviews and ratings. The assistants check prices, opening hours, availability, booking deadlines, and backup options, then add their findings and source links to one shared plan, such as a Google Sheet or Google Doc. Travelers review the suggested options, give feedback, and approve the choices they want in the itinerary.
+
+![Travelers provide their destination, dates, and preferences. ChatGPT, Claude, and Gemini use trip-planner-skill to research options, summarize reviews and ratings, and verify hours and availability before updating a shared document. Travelers review the options, give feedback, and approve their choices.](screenshots/shared-planning-flow.png)
+
+Each assistant needs a supported way to edit the document and permission to do so. If it can only read the document, it can return rows or text to paste into the right section.
+
+<sub>Brand marks and website favicons. Icon sources include [Lobe Icons](https://github.com/lobehub/lobe-icons), [Simple Icons](https://simpleicons.org/), and Wikimedia Commons ([KAYAK](https://commons.wikimedia.org/wiki/File:Kayak_Logo.svg), [Skyscanner](https://commons.wikimedia.org/wiki/File:Skyscanner_Logo_LockupHorizontal_SkyBlue_RGB.svg)).</sub>
 
 ## Install or use Trip Planner
 
@@ -17,19 +43,19 @@ Turn travel dates, preferences, and reservations into a day-by-day plan in a sha
 | [Gemini](#gemini) | Create a reusable Gem with the text file as knowledge |
 | [Codex, Claude Code, Gemini CLI and GitHub Copilot](#developer-tools) | Copy the folder into the appropriate skills directory |
 
-**Prepare the files.** On GitHub choose **Code → Download ZIP**. Extract it and rename the folder containing `SKILL.md` to `trip-planner` if GitHub added a branch suffix. For a ZIP upload, compress that folder itself. The archive should contain `trip-planner/SKILL.md` with `references/`, `assets/`, `scripts/` and `schemas/` alongside the file. If your ZIP already has that structure, use it directly. Review downloaded code before enabling it. Keep personal trip files outside the installation folder.
+**Get the upload ZIP.** Download the [ready-to-upload skill ZIP](downloads/trip-planner.zip?raw=true). If you prefer to package the source yourself, compress the `trip-planner` folder so that `trip-planner/SKILL.md` and its companion folders are inside the archive.
 
 ### ChatGPT
 
-1. In the sidebar open **Plugins → Skills**. If your interface lists **Skills** directly, open it there.
-2. Choose **Add → Upload from your computer**. Follow the picker for accepted formats. If it accepts a ZIP, use the prepared archive. Wait for the scan and review any warnings.
+1. Open [ChatGPT Skills](https://chatgpt.com/skills), or choose **Plugins → Skills** from the sidebar.
+2. Choose **Add → Upload from your computer** and select the downloaded package if the picker accepts ZIP files. Wait for the scan to complete.
 3. Check the installed list. In a new chat type `@` and select Trip Planner if offered. Try the test below.
 
 Availability and upload permissions vary by account and workspace. If the menu is missing or the archive is rejected, use the text-file method above. [OpenAI’s Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 
 ### Claude
 
-1. In [Claude Plugins](https://claude.ai/plugins), select **Add → Upload plugin** and choose the prepared ZIP.
+1. Open [Claude Plugins](https://claude.ai/plugins), select **Add → Upload plugin**, and choose the downloaded skill ZIP.
 2. If your sidebar shows **Customize** instead, use **Customize → Skills → + → Create skill → Upload a skill**.
 3. Check that Trip Planner is enabled under your plugins or skills. Start a new chat and explicitly ask Claude to use Trip Planner.
 
@@ -37,12 +63,12 @@ If uploads are restricted, check your workspace settings or use the text file in
 
 ### Gemini
 
-1. On a computer, open [Gemini](https://gemini.google.com/), go to **Settings → Gems** and choose **New Gem**.
+1. On a computer, [open the Gem editor](https://gemini.google.com/gems/create) and sign in if prompted. You can also open **Gems → New Gem** from the Gemini sidebar.
 2. Name it **Trip Planner** and paste the following into **Instructions**.
 
    > Follow the attached Trip Planner guide. Ask for missing essentials together. Preserve confirmed bookings and other travelers’ edits. Give up to three feasible choices per open decision. Keep the plan in chat unless I provide an editable destination. Tell me what you could verify and save.
 
-3. Under **Knowledge → Add files**, upload [trip-planner.txt](trip-planner.txt) from the extracted folder. Save the Gem and open it for a new conversation.
+3. Under **Knowledge → Add files → Upload files**, choose the [downloaded text guide](trip-planner.txt?raw=true). Save the Gem and open it for a new conversation.
 
 A Gem uses the written workflow. It does not install the bundled Python tools. If Gems are unavailable, attach the text file in a regular conversation. [Google’s Gems guide](https://support.google.com/gemini/answer/15146780?hl=en)
 
@@ -118,6 +144,8 @@ The [JSON format](schemas/trip.schema.json) is a snapshot of timed events and pa
 [Release history](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
 
 ## Explore the spreadsheet example
+
+![Three days in fictional Port Lumen with hotel nights, a booked class, tram rides, rainy-day alternatives and daily costs](screenshots/itinerary-preview.png)
 
 The [sample](examples/sample-itinerary.xlsx) uses a fictional town, businesses, timetables, bookings, and prices. It illustrates the layout and calculations. For real trips, ask the assistant to verify current details.
 
