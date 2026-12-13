@@ -6,6 +6,14 @@ Use these after providing the [Trip Planner instructions](../SKILL.md). Replace 
 
 > Plan a weekend for two in Lisbon, May 14–16, 2027. Our train arrives at Santa Apolónia at 10 am Friday and leaves from the same station at 5 pm Sunday. We have €650 total excluding train tickets. Prioritize local food, tiled architecture, and viewpoints. Prefer transit and short walks with few steep hills. Find three clean, quiet hotel options under €150 per night with private bathrooms. Show the full two-night cost. Leave Saturday evening free.
 
+## Compare flights for parties arriving separately
+
+> Two adults are flying from NYC and one from Boston for a Chicago weekend, May 14–16, 2027. Search economy for each party, including one carry-on per person, and compare ORD and MDW. We need to be at our Loop hotel by 5 pm Friday and will be free to depart the hotel after noon Sunday. Keep every suggested itinerary in a Flight Options section. Recommend one compatible combination and compare a shared pickup with separate trips to the hotel.
+
+## Track preferences and check a group itinerary
+
+> Give A and B separate preference sections in chat. A requires step-free routes on this trip. B prefers quiet lodging on future trips and will confirm where that preference may be saved. Check Saturday's market visit and hotel transfer against both profiles. Flag missing accessibility details and suggest a workable alternative. Recheck after we change the transfer.
+
 ## Improve an existing plan
 
 > Read every tab of my workbook. Keep my notes and confirmed bookings. Suggest up to three options for Saturday afternoon near the last morning stop. Include a rainy-day choice. Show costs for both travelers, door-to-door times, and the latest time to leave for our dinner reservation.

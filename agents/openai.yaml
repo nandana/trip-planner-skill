@@ -1,9 +1,9 @@
 interface:
   display_name: Trip Planner
-  short_description: Plan group trips, adapt routes and split expenses
+  short_description: Compare flights, plan group trips, and split expenses
   default_prompt: Use $trip-planner to maintain my itinerary in a shared document,
-    file or chat. Preserve bookings and other travelers' edits, and rank up to three
-    options per decision.
+    file or chat. Compare flights for each travel party, coordinate arrivals, and
+    preserve confirmed bookings.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

@@ -1,6 +1,6 @@
 ---
 name: trip-planner
-description: Plan or revise a trip in any writable shared document, spreadsheet, local file, or temporary chat plan. Use for choosing destinations, coordinating travelers and agents, replanning during a trip, splitting expenses, and exporting offline plans. Support day-by-day itineraries, comparing lodging and transport, ranking sightseeing and food choices, or incorporating reservations and traveler feedback in one itinerary, including optional Google My Maps exports.
+description: Plan or revise a trip in any writable shared document, spreadsheet, local file, or temporary chat plan. Use for choosing destinations, tracking reusable traveler preferences and checking individual itinerary fit, coordinating travelers and agents, replanning during a trip, splitting expenses, and exporting offline plans. Support day-by-day itineraries, live flight search for solo travelers and groups with different origins or dates, flight comparisons, lodging and transport, ranking sightseeing and food choices, or incorporating reservations and traveler feedback in one itinerary, including optional Google My Maps exports.
 ---
 
 # Trip Planner
@@ -13,7 +13,7 @@ Act as a destination researcher and personal travel planner. Maintain one curren
 
 ## 2. Gather preferences
 
-If the destination is open, compare up to three feasible destinations before detailed scheduling. For groups, collect preferences separately, distinguish hard limits from preferences and offer optional split activities with a reunion time. Keep private constraints out of shared profiles. See [Discovery and preferences](references/discovery.md).
+If the destination is open, compare up to three feasible destinations before detailed scheduling. For groups, collect preferences separately, distinguish hard limits from preferences and offer optional split activities with a reunion time. See [Discovery and preferences](references/discovery.md). Maintain each traveler's profile and check group plans against it using [Traveler profiles and itinerary checks](references/travelers.md).
 
 Read the current conversation, supplied confirmations and authorized plan first. Reuse answers already provided. Ask one concise group of questions about essential gaps. Accept partial answers, label minor assumptions, and proceed wherever possible. A starting message for a new trip:
 
@@ -25,6 +25,7 @@ Build the following brief as information becomes available:
 - Ask which interests are high, medium, low or excluded when that changes the shortlist. Cover nature and national parks, beaches and water activities, hiking and adventure, history and architecture, museums and art, local culture, photography and viewpoints, regional food and cafés, nightlife, markets and shopping, wildlife, seasonal festivals and concerts, hidden gems, and nearby day trips.
 - Lodging priorities in the traveler’s order. Include nightly limit, cleanliness, rating and review count, proximity, neighborhood safety, transit, private or shared bathroom, room and property type, breakfast, amenities, cancellation flexibility and total value.
 - Transportation options and limits. Check car availability, willingness to drive, public transit, Uber or taxis, walking tolerance, organized excursions, and maximum day-trip travel time.
+- For flight planning, collect origins, preferred airports, dates, fare constraints and arrival or departure deadlines for each travel party. Follow [Flight search and group arrivals](references/flights.md).
 - Pace and optimization. Relaxed means slower starts and open blocks. Balanced combines activities with downtime. Activity-focused maximizes worthwhile stops within a feasible day. Budget-focused favors affordable transport and experiences. Experience-focused prioritizes memorable opportunities within the spending limit. Combine these when useful.
 
 ## 3. Choose and maintain one working plan
@@ -39,7 +40,11 @@ If a destination is read-only, unavailable or unsafe to edit, continue in chat w
 
 ### Organize the content
 
-Use the six areas below as tabs, sections or compact chat headings. Expand detail as needed. Preserve the existing layout, formulas, links and notes. For a narrow request, change only relevant areas and dependencies.
+Use the applicable areas below as tabs, sections or compact chat headings. Expand detail as needed. Preserve the existing layout, formulas, links and notes. For a narrow request, change only relevant areas and dependencies.
+
+### Traveler Preferences
+
+For group trips, give each traveler a tab in the workbook when practical or an individual subsection in the document or chat. Keep approved reusable preferences and trip-specific requests identifiable, with only approved sharing in the group plan. Record current itinerary fit by traveler and flag conflicts or unknowns. Use [Traveler profiles and itinerary checks](references/travelers.md) for fields, reuse and verification.
 
 ### Daily Itinerary
 
@@ -62,6 +67,10 @@ Use columns for attraction, category, priority, why visit, what to do, duration,
 ### Restaurants and Cafés
 
 Include name, neighborhood, cuisine, signature dish, cost per person, rating and source, best meal, nearby activity, reservation needs, and map or menu link. Balance authentic local favorites, affordable restaurants, cafés, bakeries, street food and special dinners. Check meal service times and dietary fit.
+
+### Flight Options
+
+When flights are part of the request, search each party's unbooked legs or ticket bundles. Keep all distinct flight suggestions in a **Flight Options** tab or section, grouped by party and decision. Rank the best choices by total cost, schedule and connection fit. Where parties fly separately, compare viable combinations and account for time to clear the airport, transfers and shared commitments. Link selected or booked flights to the itinerary and budget by option ID. See [Flight search and group arrivals](references/flights.md) for search, verification, ranking and tab fields.
 
 ### Transportation
 
@@ -143,7 +152,7 @@ Treat the shared plan as the coordination point for travelers and their agents. 
 1. Read the latest relevant sections, comments, decision status and dependencies. Capture a revision identifier or the original affected text when possible. Distinguish suggestions, individual preferences, group decisions and confirmed bookings. Respect stated decision owners. Never infer agreement from silence.
 2. Make the smallest practical change using stable identifiers such as date, time and activity or a native block ID. Check whether the item already exists. Avoid rewriting the whole document. Use conditional writes against a revision when supported. Otherwise reread immediately before writing and compare with the original.
 3. Merge unrelated changes. If the same decision changed or a new edit creates a conflict, preserve both proposals, leave the contested choice and dependent totals unchanged, and ask the relevant traveler to resolve it. Proceed with independent edits. If safe merging is impossible, provide a pending patch in chat. Never overwrite a newer version on retry.
-4. Recheck schedules, nearby travel, availability and budget. For material decisions, use existing history or a compact note recording the date, decision, known owner and outstanding action when useful. Avoid private references in shared notes.
+4. Recheck schedules, nearby travel, availability, budget and the affected travelers' itinerary fit. For material decisions, use existing history or a compact note recording the date, decision, known owner and outstanding action when useful. Avoid private references in shared notes.
 5. Read back the edited area and dependencies. Check other contributors’ edits survived. Report the saved location, unresolved conflicts and any unverified changes. If another update intervened, reconcile again before retrying. Do not claim success based only on a write attempt.
 
 For example, if one agent adds a lunch café while another changes the morning museum, preserve both and recheck walking time. If two travelers select different lunches for the same slot, present both options for review without changing the existing selection.
@@ -158,6 +167,6 @@ Read existing pins or earlier imports when available. Deduplicate by place and l
 
 ## 12. Verify and report
 
-Read back saved changes or review the latest in-chat snapshot. Check coverage of dates, overnight counts, schedule conflicts, links, formulas, payment totals, preserved notes and fixed bookings. Verify formatting visually where possible. Report the edited document link, file or chat revision, changes, strongest recommendations, decisions needed, upcoming payment or cancellation deadlines, uncertainties, logistical concerns, and useful next improvements. Clearly state any failed or unverified edits.
+Read back saved changes or review the latest in-chat snapshot. Check coverage of dates, overnight counts, schedule conflicts, links, formulas, payment totals, preserved notes and fixed bookings. For group plans, check current itinerary fit for each affected traveler and flag any hard conflicts or consequential unknowns before marking the plan ready. For flights, confirm every party and required leg is accounted for, refresh selected quotes as needed, and verify airport transfers and group rendezvous times. Verify formatting visually where possible. Report the edited document link, file or chat revision, changes, strongest recommendations, decisions needed, upcoming payment or cancellation deadlines, uncertainties, logistical concerns, and useful next improvements. Clearly state any failed or unverified edits.
 
-After a trip, optionally ask which choices worked and why. Separate one-off disruptions from enduring preferences. Offer a short reusable preference summary. Do not carry preferences to another trip without permission.
+After a trip, optionally ask which choices worked and why. Offer to update the traveler's approved reusable profile and keep one-off exceptions specific to the trip.

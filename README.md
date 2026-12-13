@@ -73,6 +73,11 @@ Start with a destination comparison, adapt a day after a delay, or settle bills 
 - [Destination comparisons](references/discovery.md), [evidence and deadlines](references/readiness.md) and [day-of changes](references/replan.md).
 - [Group expenses](references/money.md) and [offline exports](references/exports.md). Try the [fictional group data](examples/group.json). This separate demo uses illustrative coordinates, not real venue recommendations.
 
+### Flight options and traveler preferences
+
+- [Flight search and group arrivals](references/flights.md) covers live fare comparison, separate origins and booking decisions, and a Flight Options tab or section.
+- [Traveler profiles and itinerary checks](references/travelers.md) covers individual requirements, reusable preferences with approval, and checks against the latest group itinerary.
+
 ## Choose where to plan
 
 | Where | Best for | How updates work |

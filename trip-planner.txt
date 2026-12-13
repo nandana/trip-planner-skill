@@ -9,7 +9,7 @@ Act as a destination researcher and personal travel planner. Maintain one curren
 
 ## 2. Gather preferences
 
-If the destination is open, compare up to three feasible destinations before detailed scheduling. For groups, collect preferences separately, distinguish hard limits from preferences and offer optional split activities with a reunion time. Keep private constraints out of shared profiles. See [Discovery and preferences](references/discovery.md).
+If the destination is open, compare up to three feasible destinations before detailed scheduling. For groups, collect preferences separately, distinguish hard limits from preferences and offer optional split activities with a reunion time. See [Discovery and preferences](references/discovery.md). Maintain each traveler's profile and check group plans against it using [Traveler profiles and itinerary checks](references/travelers.md).
 
 Read the current conversation, supplied confirmations and authorized plan first. Reuse answers already provided. Ask one concise group of questions about essential gaps. Accept partial answers, label minor assumptions, and proceed wherever possible. A starting message for a new trip:
 
@@ -21,6 +21,7 @@ Build the following brief as information becomes available:
 - Ask which interests are high, medium, low or excluded when that changes the shortlist. Cover nature and national parks, beaches and water activities, hiking and adventure, history and architecture, museums and art, local culture, photography and viewpoints, regional food and cafés, nightlife, markets and shopping, wildlife, seasonal festivals and concerts, hidden gems, and nearby day trips.
 - Lodging priorities in the traveler’s order. Include nightly limit, cleanliness, rating and review count, proximity, neighborhood safety, transit, private or shared bathroom, room and property type, breakfast, amenities, cancellation flexibility and total value.
 - Transportation options and limits. Check car availability, willingness to drive, public transit, Uber or taxis, walking tolerance, organized excursions, and maximum day-trip travel time.
+- For flight planning, collect origins, preferred airports, dates, fare constraints and arrival or departure deadlines for each travel party. Follow [Flight search and group arrivals](references/flights.md).
 - Pace and optimization. Relaxed means slower starts and open blocks. Balanced combines activities with downtime. Activity-focused maximizes worthwhile stops within a feasible day. Budget-focused favors affordable transport and experiences. Experience-focused prioritizes memorable opportunities within the spending limit. Combine these when useful.
 
 ## 3. Choose and maintain one working plan
@@ -35,7 +36,11 @@ If a destination is read-only, unavailable or unsafe to edit, continue in chat w
 
 ### Organize the content
 
-Use the six areas below as tabs, sections or compact chat headings. Expand detail as needed. Preserve the existing layout, formulas, links and notes. For a narrow request, change only relevant areas and dependencies.
+Use the applicable areas below as tabs, sections or compact chat headings. Expand detail as needed. Preserve the existing layout, formulas, links and notes. For a narrow request, change only relevant areas and dependencies.
+
+### Traveler Preferences
+
+For group trips, give each traveler a tab in the workbook when practical or an individual subsection in the document or chat. Keep approved reusable preferences and trip-specific requests identifiable, with only approved sharing in the group plan. Record current itinerary fit by traveler and flag conflicts or unknowns. Use [Traveler profiles and itinerary checks](references/travelers.md) for fields, reuse and verification.
 
 ### Daily Itinerary
 
@@ -58,6 +63,10 @@ Use columns for attraction, category, priority, why visit, what to do, duration,
 ### Restaurants and Cafés
 
 Include name, neighborhood, cuisine, signature dish, cost per person, rating and source, best meal, nearby activity, reservation needs, and map or menu link. Balance authentic local favorites, affordable restaurants, cafés, bakeries, street food and special dinners. Check meal service times and dietary fit.
+
+### Flight Options
+
+When flights are part of the request, search each party's unbooked legs or ticket bundles. Keep all distinct flight suggestions in a **Flight Options** tab or section, grouped by party and decision. Rank the best choices by total cost, schedule and connection fit. Where parties fly separately, compare viable combinations and account for time to clear the airport, transfers and shared commitments. Link selected or booked flights to the itinerary and budget by option ID. See [Flight search and group arrivals](references/flights.md) for search, verification, ranking and tab fields.
 
 ### Transportation
 
@@ -139,7 +148,7 @@ Treat the shared plan as the coordination point for travelers and their agents. 
 1. Read the latest relevant sections, comments, decision status and dependencies. Capture a revision identifier or the original affected text when possible. Distinguish suggestions, individual preferences, group decisions and confirmed bookings. Respect stated decision owners. Never infer agreement from silence.
 2. Make the smallest practical change using stable identifiers such as date, time and activity or a native block ID. Check whether the item already exists. Avoid rewriting the whole document. Use conditional writes against a revision when supported. Otherwise reread immediately before writing and compare with the original.
 3. Merge unrelated changes. If the same decision changed or a new edit creates a conflict, preserve both proposals, leave the contested choice and dependent totals unchanged, and ask the relevant traveler to resolve it. Proceed with independent edits. If safe merging is impossible, provide a pending patch in chat. Never overwrite a newer version on retry.
-4. Recheck schedules, nearby travel, availability and budget. For material decisions, use existing history or a compact note recording the date, decision, known owner and outstanding action when useful. Avoid private references in shared notes.
+4. Recheck schedules, nearby travel, availability, budget and the affected travelers' itinerary fit. For material decisions, use existing history or a compact note recording the date, decision, known owner and outstanding action when useful. Avoid private references in shared notes.
 5. Read back the edited area and dependencies. Check other contributors’ edits survived. Report the saved location, unresolved conflicts and any unverified changes. If another update intervened, reconcile again before retrying. Do not claim success based only on a write attempt.
 
 For example, if one agent adds a lunch café while another changes the morning museum, preserve both and recheck walking time. If two travelers select different lunches for the same slot, present both options for review without changing the existing selection.
@@ -154,10 +163,9 @@ Read existing pins or earlier imports when available. Deduplicate by place and l
 
 ## 12. Verify and report
 
-Read back saved changes or review the latest in-chat snapshot. Check coverage of dates, overnight counts, schedule conflicts, links, formulas, payment totals, preserved notes and fixed bookings. Verify formatting visually where possible. Report the edited document link, file or chat revision, changes, strongest recommendations, decisions needed, upcoming payment or cancellation deadlines, uncertainties, logistical concerns, and useful next improvements. Clearly state any failed or unverified edits.
+Read back saved changes or review the latest in-chat snapshot. Check coverage of dates, overnight counts, schedule conflicts, links, formulas, payment totals, preserved notes and fixed bookings. For group plans, check current itinerary fit for each affected traveler and flag any hard conflicts or consequential unknowns before marking the plan ready. For flights, confirm every party and required leg is accounted for, refresh selected quotes as needed, and verify airport transfers and group rendezvous times. Verify formatting visually where possible. Report the edited document link, file or chat revision, changes, strongest recommendations, decisions needed, upcoming payment or cancellation deadlines, uncertainties, logistical concerns, and useful next improvements. Clearly state any failed or unverified edits.
 
-After a trip, optionally ask which choices worked and why. Separate one-off disruptions from enduring preferences. Offer a short reusable preference summary. Do not carry preferences to another trip without permission.
-
+After a trip, optionally ask which choices worked and why. Offer to update the traveler's approved reusable profile and keep one-off exceptions specific to the trip.
 
 ----- references/discovery.md -----
 
@@ -175,7 +183,6 @@ Start with origin, reachable dates, party size, all-in budget and currency, inte
 ## When travelers differ
 
 Apply mandatory constraints first. Compare individual fit before averaging scores. Highlight a poor fit even when the average is high. Rotate whose top choice anchors each day. If splitting up is acceptable, give each subgroup a feasible route, cost, accessible meeting place, reunion time and missed-connection plan. Never assume a companion can travel alone. For shared plans, communicate the practical constraint without disclosing its private cause.
-
 
 ----- references/exports.md -----
 
@@ -196,6 +203,49 @@ For a portable subset use [the JSON schema](../schemas/trip.schema.json) and [lo
 
 JSON covers timed activities and reconciled money only. Keep decisions, source records, reservations and preferences in the working plan. Compare exports to the working revision before delivery.
 
+----- references/flights.md -----
+
+# Flight search and group arrivals
+
+Use this workflow when flights are requested, when airfare affects dates or destination choice, or when arrivals and departures constrain a shared itinerary.
+
+## 1. Define who flies and when
+
+- Give each travel party an alias and a decision owner. A travel party is one or more travelers who intend to fly together on a given leg. Record passenger counts and age categories if fares depend on them. A party can split or join others for a different leg.
+- For each party, capture acceptable origin and destination airports, dates and flexibility, one-way/round-trip/multi-city needs, cabin, required bags, budget and currency, maximum stops, overnight and self-transfer tolerance, and relevant accessibility needs. Note existing bookings and use them as anchors. Ask for missing essentials together and proceed with the parties and legs you can research.
+- Record shared deadlines such as the latest realistic arrival at a hotel, ferry terminal or event, the earliest departure after a shared commitment, and the maximum wait for a shared transfer. Capture which constraints are firm and which can move. Use aliases in shared plans and keep sensitive details private.
+
+## 2. Search and verify
+
+1. Run a live search for each party and unbooked leg or ticket bundle with the actual passenger count, dates and cabin. Prefer available flight tools such as Skyscanner live prices, Expedia or Booking.com, or a flight-search site such as Google Flights. Use flexible-date or indicative-price tools to find promising dates, then recheck those dates with a live search. Treat bundled examples and cached fares as indicative.
+2. Search the requested airports and dates first. When allowed, test nearby airports, realistic date shifts, nonstop and acceptable connections. Compare round trips with two one-ways, open jaws or multi-city tickets when they fit the route. Compare the complete price and changing or canceling each ticket separately. Keep already booked legs fixed.
+3. If coverage is poor, a search fails, or the top results have missing fare details, try another available provider or the airline's public booking site. Cross-check shortlisted schedules and fare terms with the operating airline or the seller when accessible. Record which itineraries were only seen on an aggregator. If live offers still cannot be obtained, report the routes checked, mark prices and availability unknown, and give specific search links or search inputs.
+4. Compare like-for-like fare classes. Capture the fare with taxes, required carry-on or checked bags, any required seat or other fees, and passenger counts. Show per-person or passenger-category pricing where available and the total for the party. Use a single party quote when that is what the source gives. Include airport transfers, extra hotel nights or other material costs in the door-to-door comparison without counting them again as airfare. Mark missing fees, mixed currencies, seller-only terms and unverified seat availability. Reprice the full party before booking.
+5. Check stops and layover lengths, terminal or airport changes, overnight dates, baggage recheck, self-transfers, and whether connections are protected. Verify relevant airline rules and official transit or entry requirements where they affect feasibility. Capture cancellation, changes, credit/refund rules, and any actual booking or hold deadline. Label timing and prices with the source and time checked, including the time zone. Never infer availability, guarantees or deadlines from a search result.
+
+## 3. Rank options and coordinate the group
+
+- Apply each party's hard constraints first. Mark up to three distinct viable picks per decision unless the traveler asks for more: best fit, lowest comparable total, and a useful backup such as a nonstop or more flexible fare. Explain the main trade-off using total cost, door-to-door time, stops, reliability of the connection, overnight fatigue, fare terms, and the party's priorities. Only apply ranking labels that distinguish the options.
+- Where one choice affects another, compare compatible combinations of party options. Compare group cost, airport and terminal, expected time to clear immigration or collect bags if relevant, onward trip to the rendezvous, and the earliest feasible time everyone can meet. Use full dates and local time zones, including overnight arrivals. Account for waiting and realistic buffers.
+- If parties land far apart in time or at different airports, compare a shared pickup with separate transfers and a hotel or venue rendezvous. For the return, compute leave-by times for each distinct departure, accounting for airport check-in, security and ground travel. Record who is affected when weather, fatigue, a cancellation or a delay changes a plan. Suggest the smallest viable revision and a trigger for switching to a fallback. Use [Routing and live changes](replan.md) to update the rest of the itinerary.
+
+## 4. Maintain the Flight Options tab or section
+
+Reuse an existing flight tab or section when possible. Otherwise add **Flight Options** to the working plan when flying is part of the request. Use a separate tab in a writable workbook or a heading in the document or chat. Save every distinct option you recommend or present for consideration, including backups, under the corresponding party and decision. Keep duplicate offers and expired quotes from crowding active choices. Refresh the existing rows, retain useful seller alternatives and mark stale or withdrawn suggestions explicitly.
+
+Use one row per comparable ticket option, with outbound and return details together for a bundled fare. Split wide tables into a shortlist and linked details when needed using the same option IDs. Include the following fields where applicable.
+
+| Field | Record |
+| --- | --- |
+| Option ID, party and decision | Stable ID, traveler alias or party name, passenger count, outbound/return/multi-city decision or ticket bundle |
+| Flight and schedule | Operating airline and flight numbers when known, airport codes, local dates and times with zones, next-day arrivals, stops, layovers, duration and connection type |
+| Quote and terms | Cabin and fare brand, fare and known fees, required bags, estimated per-person and party totals with currency, changes/refunds, seat or baggage limitations |
+| Group fit | Estimated ground transfer time/cost, ready-to-meet time and location, relevant cutoff, dependencies and material risks |
+| Status and evidence | Rank/reason, Suggested, Selected, Booked, or Expired/Unavailable, seller/source, link, exact quote timestamp and recheck trigger |
+
+Link selected or booked option IDs to the affected days. Mark selected flights tentative until confirmed. Add only selected estimates and actual booked charges to the budget, once per ticket purchase or quote, even when the itinerary shows several legs or travelers. Alternatives stay outside the total. Record transfer costs separately and count a shared transfer once. Show unresolved expenses and which parties still need a decision.
+
+On a refresh, preserve confirmed bookings, update the quote and seller terms, and recheck connections, pickup, lodging, shared events, budget and any dependent exports. Follow [Evidence and readiness](readiness.md) for recheck deadlines. Keep confirmation codes, ticket numbers, passport data and tokenized links out of shared plans. Search and recommendation alone do not authorize booking, cancellation, payments, messages or monitoring.
 
 ----- references/groups.md -----
 
@@ -220,7 +270,6 @@ Define eligible participants, deadline with zone, decision owner, feasible optio
 
 Show participation, tally, unresolved concerns and the next action. Close a decision only when its rule is satisfied. Selection does not authorize purchase. Collect only approved public votes. A shared table cannot guarantee anonymous voting.
 
-
 ----- references/money.md -----
 
 # Group expenses
@@ -230,7 +279,6 @@ Keep the planning budget separate from the settlement ledger. Include only actua
 Use integer minor units with the correct currency precision. Divide an equal split by participant count and allocate remaining minor units in an agreed deterministic order. Check custom shares sum exactly. Maintain one ledger per currency. Record exchange only with permission, rate, date and source. A reimbursement from A to B increases A’s balance and decreases B’s balance. It never increases trip spending.
 
 Compute balance as payments minus allocated shares plus transfers sent minus transfers received. Positive receives, negative owes. Require zero sum per currency. Match debtors to creditors until cleared. Display proposed transfers for review only. Do not send money. For refunds reconcile against the original payment and preserve the audit trail. The optional script expects reconciled nonnegative charges and existing transfers.
-
 
 ----- references/readiness.md -----
 
@@ -259,7 +307,6 @@ Use real deadlines in the relevant local zone. Work backward from each date. Dis
 
 Offer reminders as files or suggested actions. Never imply ongoing monitoring or schedule tasks without a request and supported tools.
 
-
 ----- references/replan.md -----
 
 # Optimize a day and recover from disruption
@@ -279,6 +326,45 @@ Show walking distance, transit and waiting, scheduled visits, meal time, unalloc
 
 Example with invented times: dinner check-in is 18:00. A 25-minute ride plus 15 minutes of waiting and 10 minutes of margin gives 17:10 as the latest departure. At 16:40 a 45-minute visit no longer fits. Offer a nearby 20-minute break.
 
+----- references/travelers.md -----
+
+# Traveler profiles and itinerary checks
+
+## Capture one profile per traveler
+
+Give each traveler a stable alias or agreed display name within the plan. Provide one tab per traveler in a workbook when practical, or one subsection per traveler in a document or chat. Use a **Traveler Preferences** index when there are separate tabs. In existing plans, reuse their layout and link to each profile. Group preferences can summarize agreements and link to profiles. A travel party that shares a flight can still have different individual preferences.
+
+Use one row per preference, requirement, or availability constraint. Ask travelers to supply or confirm their own entries. Mark information provided by someone else as unconfirmed unless the traveler authorized that person to speak for them. Leave missing answers unknown. Ask only for details relevant to a decision and keep planning unaffected portions.
+
+| Field | What to record |
+| --- | --- |
+| ID and topic | Stable ID, such as A-01, and topic. Consider interests, pace and rest, walking and accessibility, food, lodging, flight and transport preferences, timing, and budget. |
+| Preference and priority | Actionable statement with Required, High, Medium, Low, or Unknown priority. Label positive interests and things to avoid explicitly. Capture thresholds or conditions, such as a maximum walk or an acceptable exception. |
+| Scope and provenance | Trip-only, or reusable with approval. Note any destination, season, or travel companion conditions, the source, whether the traveler confirmed it, and when it was last confirmed. |
+| Sharing and reuse | Record consent to share the practical detail with the group separately from consent to keep and reuse it. For reuse, record the approved private destination and any limits. |
+
+Keep health information, precise private budget limits, and underlying reasons in an authorized private location only when the traveler expressly requests it. Record the minimum actionable requirement. A different tab inside a shared workbook has the same audience as the workbook. If a constraint affects the group, ask what practical requirement may be shared or apply it privately and surface only the schedule implication. Do not store sensitive explanations or private source links in shared plans or exports. Apply this rule to itinerary checks and notes as well as profiles.
+
+## Reuse and update profiles
+
+- Default to trip-only. Use the latest directly confirmed preferences for this trip. If a new instruction differs from an approved reusable preference, apply the new instruction to this trip. Change the reusable profile only when the traveler confirms the change is lasting. Keep any one-off exception local to the trip.
+- Save reusable preferences only with that traveler's approval and in their authorized private destination. Read the existing profile before writing, update the relevant entries, and verify the change. Record the scope, source and confirmation date. If saving is unavailable or the traveler prefers to carry it themselves, provide a copyable profile for private reuse and state where it exists.
+- For a later trip, reuse only preferences with applicable approval and authorized access. Confirm identity and applicability before relying on the record. Reconfirm requirements and anything stale, ambiguous, or consequential before committing a plan. Keep unknown or unconfirmed details visible as open questions. A chat profile is available in the visible conversation or when the traveler supplies a copy.
+- Honor changes, exclusions and requests to stop using an entry. Keep uncertain claims marked as such. Revise dependent checks after a change. After the trip, offer to record what worked and ask which changes, if any, are worth carrying forward.
+
+## Check itinerary fit at any stage
+
+Run the check on request, before recommending or finalizing a plan, and after material itinerary changes. An update to a preference or requirement also triggers a check of affected days and options. Start with the latest itinerary revision and applicable traveler profiles. Compare only the parties and travelers affected by each activity, flight, hotel, meal, or transfer. Check the whole day when a requirement covers cumulative walking, rest, timing, or spending. Preserve confirmed bookings and flag any conflict that needs a decision.
+
+Use one row per relevant traveler and item or day. In a large plan, keep the current exceptions and unresolved checks easy to find. Use trip revision and preference IDs to make results traceable, with only shareable details in the group view.
+
+| Itinerary revision and item | Traveler | Preference ID or shareable requirement | Result | Evidence or action |
+| --- | --- | --- | --- | --- |
+| Current revision and stable day/item reference | Alias | Applicable requirement or preference | Meets, Trade-off, Conflict, or Unknown | Brief reason, smallest feasible fix or verification needed, and owner if useful |
+
+- **Meets** means the plan satisfies the requirement or preference based on available evidence. **Trade-off** means a soft preference is missed. **Conflict** means a required constraint is unmet. **Unknown** means information or confirmation is missing. Mark a result conditional when it relies on a named condition.
+- Check each person's hard constraints before ranking group fit. Bring hard conflicts and consequential unknowns to the decision owner and keep the affected choice provisional. Compare accommodations, equivalent options, and optional subgroup plans with credible transfer and reunion details. Explain who benefits or gives something up without exposing private details. Rotate priority among soft preferences when useful. Record an exception only with the affected traveler's approval.
+- Refresh prior checks for affected entries after an edit. Mark older results stale if they cannot be verified against the current revision. Check downstream effects such as a later meeting, another traveler's budget, or a canceled accessible option. Use the existing [group coordination](groups.md) and [replanning](replan.md) rules to write changes safely.
 
 ----- assets/group.md -----
 
@@ -287,11 +373,23 @@ Example with invented times: dinner check-in is 18:00. A 25-minute ride plus 15 
 Dates, local zone, shared constraints and budget
 Current plan location and last verified revision
 
-## Shared preferences
+## Traveler Preferences
 
-| Alias | Top interest | Optional activity | Shared constraints | Pace |
+Shared requirements and agreements · Link to each traveler's shareable profile
+
+### Traveler A
+
+| ID | Topic | Preference or requirement | Priority | Scope | Source and confirmation date |
+| --- | --- | --- | --- | --- | --- |
+| A-01 | | | | Trip-only | |
+
+Repeat this section or workbook tab for each traveler. Add only what each traveler has approved for sharing. Follow [Traveler profiles and itinerary checks](../references/travelers.md) for private records and reuse permissions.
+
+## Itinerary fit
+
+| Revision and item | Traveler | Shareable preference ID or requirement | Result | Evidence or action |
 | --- | --- | --- | --- | --- |
-| A | | | | |
+| | | | | |
 
 ## Work
 
@@ -304,6 +402,13 @@ Current plan location and last verified revision
 | ID | Options | Rule and eligible voters | Votes or tally | Deadline and zone | Owner | Outcome |
 | --- | --- | --- | --- | --- | --- | --- |
 | D1 | | To agree | Pending | | | Open |
+
+## Flight Options
+
+| Option ID | Party and decision | Local flight dates, airports and times | Stops and risks | Party total and fare terms | Transfer and rendezvous | Status | Source and time checked |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+Record the shared rendezvous and fallback here. Use [Flight search and group arrivals](../references/flights.md) for quote and booking details.
 
 ## Day and date
 
